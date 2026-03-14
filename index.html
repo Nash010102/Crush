@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Have a Question For You 💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Floating hearts background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- SCREEN 1: Intro -->
+  <div class="screen active" id="screen1">
+    <div class="card">
+      <div class="emoji-bounce">💌</div>
+      <h1>Hey you...</h1>
+      <p class="subtitle">I have something important to ask you</p>
+      <button class="btn btn-primary pulse" onclick="nextScreen(2)">Open</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: The Question -->
+  <div class="screen" id="screen2">
+    <div class="card">
+      <div class="emoji-bounce">🥺👉👈</div>
+      <h1 class="cursive">Will you go on a date with me?</h1>
+      <p class="subtitle">Please say yes, it would make me the happiest person ever ✨</p>
+      <div class="btn-container">
+        <button class="btn btn-yes" id="yesBtn" onclick="sayYes()">Yes! 💖</button>
+        <button class="btn btn-no" id="noBtn">No 😢</button>
+      </div>
+      <p class="tiny-text" id="noCounter"></p>
+    </div>
+  </div>
+
+  <!-- SCREEN 3: Celebration -->
+  <div class="screen" id="screen3">
+    <div class="card celebration">
+      <div class="emoji-bounce big">🎉💖🎉</div>
+      <h1 class="cursive">YAYYY!!</h1>
+      <p class="subtitle">I knew you'd say yes! 🥰</p>
+      <p>You just made my whole entire day, week, month, year... okay, my whole life. 💕</p>
+      <div class="date-details">
+        <p>🗓️ I'll plan something special</p>
+        <p>📍 It's gonna be amazing, trust me</p>
+        <p>👗 Just bring your cute self</p>
+      </div>
+      <p class="countdown-text">Can't wait to see you! 🦋</p>
+      <button class="btn btn-primary" onclick="replay()">See it again 🔁</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
